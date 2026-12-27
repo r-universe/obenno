@@ -6,3 +6,8 @@
 	path = scSpotlight
 	url = https://github.com/obenno/scSpotlight
 	branch = v0.0.5
+[submodule "synvista"]
+	path = synvista
+	url = https://github.com/obenno/synvista
+	branch = v0.1.0
+	subdir = r
